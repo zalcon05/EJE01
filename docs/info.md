@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+UN EJEMPLO SIMPLE DE UN SUMADOR
 
 ## How to test
 
-Explain how to use your project
+USAR LAS ENTRADAS PARA GENERAR UNA SUMA
 
 ## External hardware
 
